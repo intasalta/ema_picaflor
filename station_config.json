@@ -1,0 +1,17 @@
+{
+  "folder": "finca_picaflor",
+  "station_id": 1706,
+  "station_code": 30662,
+  "name": "Finca Picaflor",
+  "short_name": "GVA Finca Picaflor",
+  "owner": "Ganadera Valle de Anta S.A.",
+  "city": "Joaquín V. González",
+  "province": "Salta",
+  "location_label": "Joaquín V. González, Anta, Salta",
+  "latitude": -25.102435,
+  "longitude": -64.122586,
+  "elevation_m": 379,
+  "model": "Estación Automática Omixom",
+  "history_start": "2025-09-19",
+  "omixom_url": "https://new.omixom.com/station?s=30662"
+}
