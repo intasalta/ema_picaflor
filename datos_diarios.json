@@ -10958,13 +10958,13 @@
     "lluvia_max_horaria": 0.0,
     "delta_t_med": 2.2,
     "ith_max": 75.3,
-    "et_mm": 3.87,
-    "viento_med": 4.7,
+    "et_mm": 3.88,
+    "viento_med": 4.6,
     "rafaga_max": 39.2,
     "hora_rafaga": "00:00",
     "dir_dom": "SSW",
     "grados_calor": 0.0,
-    "grados_frio": 2.1,
+    "grados_frio": 2.2,
     "registros": 12
   }
 ]
