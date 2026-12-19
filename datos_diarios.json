@@ -10945,12 +10945,12 @@
   },
   {
     "fecha": "2026-12-19",
-    "temp_media": 24.4,
+    "temp_media": 24.5,
     "temp_max": 30.2,
     "hora_max": "14:00",
     "temp_min": 21.3,
     "hora_min": "04:00",
-    "hum_media": 74.5,
+    "hum_media": 74.4,
     "hum_max": 87.8,
     "hum_min": 54.9,
     "presion_med": 968.0,
@@ -10962,7 +10962,7 @@
     "viento_med": 3.4,
     "rafaga_max": 39.2,
     "hora_rafaga": "00:00",
-    "dir_dom": "S",
+    "dir_dom": "SSW",
     "grados_calor": 0.0,
     "grados_frio": 4.6,
     "registros": 18
