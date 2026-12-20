@@ -10950,21 +10950,21 @@
     "hora_max": "14:00",
     "temp_min": 21.3,
     "hora_min": "04:00",
-    "hum_media": 73.6,
+    "hum_media": 73.8,
     "hum_max": 87.8,
     "hum_min": 54.9,
-    "presion_med": 967.8,
+    "presion_med": 967.9,
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
     "delta_t_med": 3.4,
     "ith_max": 78.7,
     "et_mm": 5.15,
-    "viento_med": 2.7,
+    "viento_med": 2.6,
     "rafaga_max": 39.2,
     "hora_rafaga": "00:00",
     "dir_dom": "S",
     "grados_calor": 0.0,
-    "grados_frio": 6.2,
-    "registros": 23
+    "grados_frio": 6.5,
+    "registros": 24
   }
 ]
