@@ -10953,7 +10953,7 @@
     "hum_media": 73.7,
     "hum_max": 87.8,
     "hum_min": 54.9,
-    "presion_med": 967.9,
+    "presion_med": 967.8,
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
     "delta_t_med": 3.4,
@@ -10966,5 +10966,29 @@
     "grados_calor": 0.0,
     "grados_frio": 6.5,
     "registros": 24
+  },
+  {
+    "fecha": "2026-12-20",
+    "temp_media": 25.4,
+    "temp_max": 25.4,
+    "hora_max": "00:00",
+    "temp_min": 25.4,
+    "hora_min": "00:00",
+    "hum_media": 75.6,
+    "hum_max": 75.6,
+    "hum_min": 75.6,
+    "presion_med": 968.7,
+    "lluvia_mm": 0.0,
+    "lluvia_max_horaria": 0.0,
+    "delta_t_med": null,
+    "ith_max": 75.0,
+    "et_mm": 0.0,
+    "viento_med": 0.0,
+    "rafaga_max": 0.0,
+    "hora_rafaga": "00:00",
+    "dir_dom": "SE",
+    "grados_calor": 0.0,
+    "grados_frio": 0.3,
+    "registros": 1
   }
 ]
