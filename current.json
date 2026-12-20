@@ -1,19 +1,19 @@
 {
-  "ts": 1797759000,
+  "ts": 1797759600,
   "station_date": "20/12/2026",
-  "station_time": "06:30",
+  "station_time": "06:40",
   "temp_out": 25.0,
-  "hum_out": 78.5,
-  "dew_point": 21.0,
+  "hum_out": 79.2,
+  "dew_point": 21.1,
   "heat_index": 25.0,
   "wind_chill": 25.0,
   "wind_speed": 0.0,
   "wind_gust": 0.0,
   "wind_deg": 135,
   "wind_dir": "SE",
-  "bar": 968.0,
+  "bar": 968.2,
   "delta_t": 2.5,
-  "ith": 74.7,
+  "ith": 74.8,
   "source": "Omixom",
   "et_calculated": true,
   "bar_trend": "Subiendo lentamente",
@@ -51,5 +51,5 @@
   "hi_wind_speed": 0.0,
   "hi_monthly_wind_speed": 51.7,
   "hi_yearly_wind_speed": 69.1,
-  "generated_at": "2026-12-20 06:31:28"
+  "generated_at": "2026-12-20 06:46:04"
 }
