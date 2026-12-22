@@ -11017,7 +11017,7 @@
   },
   {
     "fecha": "2026-12-22",
-    "temp_media": 36.9,
+    "temp_media": 36.8,
     "temp_max": 44.6,
     "hora_max": "16:00",
     "temp_min": 27.4,
@@ -11028,7 +11028,7 @@
     "presion_med": 959.5,
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
-    "delta_t_med": 8.3,
+    "delta_t_med": 8.8,
     "ith_max": 88.9,
     "et_mm": 9.19,
     "viento_med": 7.3,
