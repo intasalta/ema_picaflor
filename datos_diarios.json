@@ -11017,7 +11017,7 @@
   },
   {
     "fecha": "2026-12-22",
-    "temp_media": 31.1,
+    "temp_media": 31.2,
     "temp_max": 34.4,
     "hora_max": "00:00",
     "temp_min": 27.4,
@@ -11031,7 +11031,7 @@
     "delta_t_med": 6.9,
     "ith_max": 83.6,
     "et_mm": 5.25,
-    "viento_med": 1.2,
+    "viento_med": 1.5,
     "rafaga_max": 26.7,
     "hora_rafaga": "03:00",
     "dir_dom": "NE",
