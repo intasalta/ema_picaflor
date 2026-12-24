@@ -11070,13 +11070,13 @@
     "hora_max": "00:00",
     "temp_min": 30.3,
     "hora_min": "06:00",
-    "hum_media": 42.7,
+    "hum_media": 42.6,
     "hum_max": 51.3,
     "hum_min": 31.6,
     "presion_med": 958.1,
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
-    "delta_t_med": 9.6,
+    "delta_t_med": 9.5,
     "ith_max": 82.3,
     "et_mm": 5.03,
     "viento_med": 7.6,
@@ -11084,7 +11084,7 @@
     "hora_rafaga": "02:00",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 5.4,
+    "grados_frio": 5.5,
     "registros": 9
   }
 ]
