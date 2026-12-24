@@ -11066,7 +11066,7 @@
   {
     "fecha": "2026-12-24",
     "temp_media": 34.0,
-    "temp_max": 39.2,
+    "temp_max": 39.4,
     "hora_max": "11:00",
     "temp_min": 30.3,
     "hora_min": "06:00",
@@ -11078,7 +11078,7 @@
     "lluvia_max_horaria": 0.0,
     "delta_t_med": 10.1,
     "ith_max": 86.0,
-    "et_mm": 6.27,
+    "et_mm": 6.34,
     "viento_med": 6.2,
     "rafaga_max": 32.1,
     "hora_rafaga": "02:00",
