@@ -11046,21 +11046,21 @@
     "hora_max": "16:00",
     "temp_min": 30.4,
     "hora_min": "06:00",
-    "hum_media": 35.1,
+    "hum_media": 34.8,
     "hum_max": 49.5,
     "hum_min": 23.8,
-    "presion_med": 957.1,
+    "presion_med": 957.0,
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
     "delta_t_med": 10.5,
     "ith_max": 90.1,
-    "et_mm": 8.65,
-    "viento_med": 14.7,
+    "et_mm": 8.66,
+    "viento_med": 14.3,
     "rafaga_max": 49.0,
     "hora_rafaga": "16:00",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 17.0,
-    "registros": 21
+    "grados_frio": 17.8,
+    "registros": 22
   }
 ]
