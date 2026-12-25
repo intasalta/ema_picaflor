@@ -11070,21 +11070,21 @@
     "hora_max": "16:00",
     "temp_min": 30.3,
     "hora_min": "06:00",
-    "hum_media": 36.2,
+    "hum_media": 36.5,
     "hum_max": 51.3,
     "hum_min": 25.6,
-    "presion_med": 959.6,
+    "presion_med": 959.7,
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
     "delta_t_med": 10.8,
     "ith_max": 89.2,
-    "et_mm": 8.21,
-    "viento_med": 4.8,
+    "et_mm": 8.2,
+    "viento_med": 4.6,
     "rafaga_max": 32.1,
     "hora_rafaga": "02:00",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 18.2,
-    "registros": 23
+    "grados_frio": 19.0,
+    "registros": 24
   }
 ]
