@@ -11089,7 +11089,7 @@
   },
   {
     "fecha": "2026-12-25",
-    "temp_media": 36.0,
+    "temp_media": 35.9,
     "temp_max": 44.5,
     "hora_max": "17:00",
     "temp_min": 27.0,
@@ -11103,7 +11103,7 @@
     "delta_t_med": 6.0,
     "ith_max": 89.5,
     "et_mm": 9.11,
-    "viento_med": 7.8,
+    "viento_med": 7.7,
     "rafaga_max": 46.9,
     "hora_rafaga": "18:00",
     "dir_dom": "NE",
