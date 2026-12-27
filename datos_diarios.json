@@ -11148,7 +11148,7 @@
     "presion_med": 975.8,
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
-    "delta_t_med": 3.2,
+    "delta_t_med": 3.7,
     "ith_max": 75.7,
     "et_mm": 5.39,
     "viento_med": 0.2,
@@ -11156,7 +11156,7 @@
     "hora_rafaga": "04:00",
     "dir_dom": "SW",
     "grados_calor": 0.0,
-    "grados_frio": 2.5,
+    "grados_frio": 2.4,
     "registros": 14
   }
 ]
