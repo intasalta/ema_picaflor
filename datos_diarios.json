@@ -11176,9 +11176,9 @@
     "ith_max": 81.0,
     "et_mm": 6.55,
     "viento_med": 0.2,
-    "rafaga_max": 8.4,
+    "rafaga_max": 10.1,
     "hora_rafaga": "15:00",
-    "dir_dom": "SSW",
+    "dir_dom": "S",
     "grados_calor": 0.0,
     "grados_frio": 5.5,
     "registros": 16
