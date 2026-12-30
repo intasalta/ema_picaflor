@@ -11223,12 +11223,12 @@
     "delta_t_med": 3.5,
     "ith_max": 83.7,
     "et_mm": 5.8,
-    "viento_med": 5.9,
+    "viento_med": 5.8,
     "rafaga_max": 75.5,
     "hora_rafaga": "12:00",
     "dir_dom": "S",
     "grados_calor": 0.0,
-    "grados_frio": 7.0,
+    "grados_frio": 6.9,
     "registros": 20
   }
 ]
