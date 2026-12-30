@@ -11220,7 +11220,7 @@
     "presion_med": 960.6,
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
-    "delta_t_med": 1.2,
+    "delta_t_med": 1.0,
     "ith_max": 76.2,
     "et_mm": 2.99,
     "viento_med": 1.2,
