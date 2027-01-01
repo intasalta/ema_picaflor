@@ -11257,7 +11257,7 @@
   },
   {
     "fecha": "2027-01-01",
-    "temp_media": 27.5,
+    "temp_media": 27.4,
     "temp_max": 35.5,
     "hora_max": "16:00",
     "temp_min": 22.0,
@@ -11270,7 +11270,7 @@
     "lluvia_max_horaria": 0.0,
     "delta_t_med": 5.7,
     "ith_max": 82.2,
-    "et_mm": 6.73,
+    "et_mm": 6.72,
     "viento_med": 2.5,
     "rafaga_max": 31.1,
     "hora_rafaga": "09:00",
